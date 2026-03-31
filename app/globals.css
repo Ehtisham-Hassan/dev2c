@@ -2,23 +2,23 @@
 
 /* ─── Design Tokens ─── */
 :root {
-  /* Light Mode — clean black & white */
+  /* Light Mode — clean & refined */
   --bg-primary: #ffffff;
   --bg-secondary: #f8fafc;
   --bg-card: #f1f5f9;
   --bg-card-hover: #e2e8f0;
-  --border: rgba(0, 0, 0, 0.08);
-  --border-strong: rgba(0, 0, 0, 0.15);
-  --accent-blue: #1e293b;
-  --accent-cyan: #0f172a;
-  --accent-gradient: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  --border: rgba(0, 0, 0, 0.06);
+  --border-strong: rgba(0, 0, 0, 0.10);
+  --accent-blue: #475569;
+  --accent-cyan: #334155;
+  --accent-gradient: linear-gradient(135deg, #334155 0%, #64748b 100%);
   --text-primary: #0f172a;
   --text-secondary: #64748b;
-  --text-accent: #0f172a;
-  --glow-blue: rgba(0, 0, 0, 0.06);
-  --glow-cyan: rgba(0, 0, 0, 0.06);
-  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.08);
-  --shadow-glow: 0 4px 30px rgba(0, 0, 0, 0.12);
+  --text-accent: #334155;
+  --glow-blue: rgba(0, 0, 0, 0.04);
+  --glow-cyan: rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.06), 0 4px 16px rgba(0, 0, 0, 0.04);
+  --shadow-glow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
 
 .dark {
@@ -103,14 +103,16 @@ body {
 
 /* ─── Glass Card ─── */
 .glass-card {
-  background: var(--bg-card);
+  background: #ffffff;
   border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
 
 .dark .glass-card {
   background: rgba(15, 31, 61, 0.6);
+  box-shadow: none;
 }
 
 /* ─── Animations ─── */

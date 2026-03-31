@@ -12,10 +12,10 @@ const iconMap: Record<string, React.ElementType> = {
 };
 
 const stats = [
-  { value: 2, suffix: " Wks", label: "First Working Prototype", icon: "Rocket", color: "from-slate-700 to-slate-500 dark:from-white dark:to-slate-300" },
-  { value: 100, suffix: "%", label: "On-Time Delivery Rate", icon: "CheckCircle", color: "from-slate-600 to-slate-400 dark:from-slate-200 dark:to-slate-400" },
-  { value: 50, suffix: "+", label: "Enterprise Clients", icon: "Building2", color: "from-slate-500 to-slate-700 dark:from-slate-300 dark:to-slate-100" },
-  { value: 24, suffix: "/7", label: "Guaranteed Response", icon: "Clock", color: "from-slate-600 to-slate-800 dark:from-slate-400 dark:to-slate-200" },
+  { value: 2, suffix: " Wks", label: "First Working Prototype", icon: "Rocket", color: "from-gray-800 to-gray-600 dark:from-gray-200 dark:to-gray-400" },
+  { value: 100, suffix: "%", label: "On-Time Delivery Rate", icon: "CheckCircle", color: "from-gray-700 to-gray-500 dark:from-gray-300 dark:to-gray-500" },
+  { value: 50, suffix: "+", label: "Enterprise Clients", icon: "Building2", color: "from-gray-600 to-gray-800 dark:from-gray-100 dark:to-gray-300" },
+  { value: 24, suffix: "/7", label: "Guaranteed Response", icon: "Clock", color: "from-gray-700 to-gray-900 dark:from-gray-200 dark:to-gray-400" },
 ];
 
 function useCountUp(target: number, duration = 2000, start = false) {
@@ -54,7 +54,7 @@ function StatCard({
       <div
         className={`w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br ${stat.color} flex items-center justify-center mb-5`}
       >
-        <Icon size={24} className="text-white" />
+        <Icon size={24} className="text-white dark:text-gray-900" />
       </div>
       {/* Counter */}
       <div className="font-[var(--font-jakarta)] text-4xl font-extrabold text-[var(--text-primary)]">

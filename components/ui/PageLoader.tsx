@@ -86,8 +86,8 @@ function PageLoader({ onDone }: { onDone: () => void }) {
       <div className="relative z-10 flex flex-col items-center gap-5">
         {/* Square logo */}
         <div className="relative w-16 h-16">
-          <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-slate-700 to-slate-500 dark:from-white dark:to-slate-300 rotate-12 opacity-40" />
-          <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-slate-700 to-slate-500 dark:from-white dark:to-slate-300 flex items-center justify-center">
+          <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-gray-800 to-gray-600 dark:from-gray-200 dark:to-gray-400 rotate-12 opacity-40" />
+          <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-gray-800 to-gray-600 dark:from-gray-200 dark:to-gray-400 flex items-center justify-center">
             <span className="text-2xl font-extrabold text-white font-[var(--font-jakarta)]">A</span>
           </div>
         </div>

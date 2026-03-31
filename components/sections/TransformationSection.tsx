@@ -27,7 +27,7 @@ export default function TransformationSection() {
               Traditional Approach
             </div>
             <div className="p-5 col-span-1 border-l border-[var(--border)]">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-gradient-to-r from-slate-700 to-slate-500 dark:from-white dark:to-slate-300 text-xs font-bold text-white uppercase tracking-wider">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-gradient-to-r from-gray-800 to-gray-600 dark:from-gray-200 dark:to-gray-400 text-xs font-bold text-white uppercase tracking-wider">
                 ✦ AGI Solution
               </div>
             </div>
@@ -48,9 +48,9 @@ export default function TransformationSection() {
                 </div>
                 <span className="text-sm text-[var(--text-secondary)]">{row.traditional}</span>
               </div>
-              <div className="p-5 border-l border-[var(--border)] flex items-center gap-3 bg-blue-500/5">
-                <div className="w-6 h-6 rounded-full bg-gradient-to-br from-slate-700 to-slate-500 dark:from-white dark:to-slate-300 flex items-center justify-center flex-shrink-0">
-                  <Check size={12} className="text-white" />
+              <div className="p-5 border-l border-[var(--border)] flex items-center gap-3 bg-[var(--bg-card)]">
+                <div className="w-6 h-6 rounded-full bg-gradient-to-br from-gray-800 to-gray-600 dark:from-gray-200 dark:to-gray-400 flex items-center justify-center flex-shrink-0">
+                  <Check size={12} className="text-white dark:text-gray-900" />
                 </div>
                 <span className="text-sm font-medium text-[var(--text-accent)]">{row.agi}</span>
               </div>

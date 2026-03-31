@@ -28,12 +28,12 @@ function TeamCard({ member }: { member: (typeof team)[0] }) {
       {/* Photo area */}
       <div className="relative h-56 overflow-hidden">
         {/* Gradient background — always visible behind */}
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-600/30 to-cyan-500/20" />
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-500/20 to-slate-300/10" />
 
         {imgError ? (
           /* Fallback: letter avatar */
           <div className="absolute inset-0 flex items-center justify-center">
-            <div className="w-28 h-28 rounded-full bg-gradient-to-br from-slate-700 to-slate-500 dark:from-white dark:to-slate-300 flex items-center justify-center text-4xl font-bold text-white font-[var(--font-jakarta)] shadow-xl shadow-slate-500/20 group-hover:scale-105 transition-transform duration-300">
+            <div className="w-28 h-28 rounded-full bg-gradient-to-br from-gray-800 to-gray-600 dark:from-gray-200 dark:to-gray-400 flex items-center justify-center text-4xl font-bold text-white font-[var(--font-jakarta)] shadow-xl shadow-slate-500/20 group-hover:scale-105 transition-transform duration-300">
               {member.name[0]}
             </div>
           </div>
@@ -69,7 +69,7 @@ function TeamCard({ member }: { member: (typeof team)[0] }) {
             href={member.linkedin}
             aria-label={`${member.name} LinkedIn`}
             title="LinkedIn"
-            className="w-9 h-9 flex items-center justify-center rounded-full border border-[var(--border)] text-[var(--text-secondary)] hover:text-blue-400 hover:border-blue-400 transition-all"
+            className="w-9 h-9 flex items-center justify-center rounded-full border border-[var(--border)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--text-primary)] transition-all"
           >
             <LinkedInIcon />
           </a>
@@ -77,7 +77,7 @@ function TeamCard({ member }: { member: (typeof team)[0] }) {
             href={member.twitter}
             aria-label={`${member.name} Twitter / X`}
             title="Twitter / X"
-            className="w-9 h-9 flex items-center justify-center rounded-full border border-[var(--border)] text-[var(--text-secondary)] hover:text-sky-400 hover:border-sky-400 transition-all"
+            className="w-9 h-9 flex items-center justify-center rounded-full border border-[var(--border)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--text-primary)] transition-all"
           >
             <XIcon />
           </a>

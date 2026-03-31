@@ -49,7 +49,7 @@ export default function Header() {
             {/* Logo */}
             <Link href="/" className="flex items-center gap-2.5 group">
               <div className="relative w-9 h-9 flex items-center justify-center">
-                <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-slate-700 to-slate-500 dark:from-white dark:to-slate-300 rotate-6 group-hover:rotate-12 transition-transform duration-300" />
+                <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-gray-800 to-gray-600 dark:from-gray-200 dark:to-gray-400 rotate-6 group-hover:rotate-12 transition-transform duration-300" />
                 <span className="relative font-bold text-white text-sm font-[var(--font-jakarta)]">A</span>
               </div>
               <span className="text-lg font-bold font-[var(--font-jakarta)] text-[var(--text-primary)]">
@@ -92,8 +92,8 @@ export default function Header() {
                               href={item.href}
                               className="flex items-start gap-3 p-3 rounded-xl hover:bg-[var(--bg-secondary)] transition-colors group"
                             >
-                              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-600/20 to-cyan-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
-                                <div className="w-2 h-2 rounded-full bg-gradient-to-br from-slate-700 to-slate-500 dark:from-white dark:to-slate-300" />
+                              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-slate-500/10 to-slate-300/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <div className="w-2 h-2 rounded-full bg-gradient-to-br from-gray-800 to-gray-600 dark:from-gray-200 dark:to-gray-400" />
                               </div>
                               <div>
                                 <div className="text-sm font-medium text-[var(--text-primary)] group-hover:text-[var(--text-primary)] transition-colors">

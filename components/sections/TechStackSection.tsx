@@ -28,7 +28,7 @@ export default function TechStackSection() {
               onClick={() => setActive(cat)}
               className={`px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 border ${
                 active === cat
-                  ? "bg-gradient-to-r from-slate-700 to-slate-500 dark:from-white dark:to-slate-300 text-white border-transparent shadow-md"
+                  ? "bg-gradient-to-r from-gray-800 to-gray-600 dark:from-gray-200 dark:to-gray-400 text-white border-transparent shadow-md"
                   : "border-[var(--border)] text-[var(--text-secondary)] hover:border-[var(--accent-cyan)] hover:text-[var(--text-primary)]"
               }`}
             >

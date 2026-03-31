@@ -60,7 +60,7 @@ export default function Footer() {
           <div className="sm:col-span-2 lg:col-span-2">
             <Link href="/" className="flex items-center gap-2.5 group mb-4">
               <div className="relative w-9 h-9 flex items-center justify-center">
-                <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-slate-700 to-slate-500 dark:from-white dark:to-slate-300 rotate-6" />
+                <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-gray-800 to-gray-600 dark:from-gray-200 dark:to-gray-400 rotate-6" />
                 <span className="relative font-bold text-white text-sm">A</span>
               </div>
               <span className="text-lg font-bold font-[var(--font-jakarta)] text-[var(--text-primary)]">

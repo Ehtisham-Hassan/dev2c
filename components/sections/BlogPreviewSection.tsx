@@ -10,7 +10,7 @@ const posts = [
     tag: "AI Agents",
     readTime: "8 min read",
     date: "Coming Soon",
-    gradient: "from-blue-600/20 to-cyan-500/20",
+    gradient: "from-slate-500/10 to-slate-300/10",
     placeholder: true,
   },
   {
@@ -19,7 +19,7 @@ const posts = [
     tag: "Automation",
     readTime: "6 min read",
     date: "Coming Soon",
-    gradient: "from-purple-600/20 to-blue-500/20",
+    gradient: "from-slate-500/10 to-slate-400/10",
     placeholder: true,
   },
   {
@@ -28,7 +28,7 @@ const posts = [
     tag: "Web Dev",
     readTime: "10 min read",
     date: "Coming Soon",
-    gradient: "from-cyan-500/20 to-teal-500/20",
+    gradient: "from-slate-400/10 to-slate-300/10",
     placeholder: true,
   },
 ];
