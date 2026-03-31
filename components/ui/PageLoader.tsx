@@ -72,7 +72,7 @@ function PageLoader({ onDone }: { onDone: () => void }) {
   return (
     <div
       suppressHydrationWarning
-      className={`fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-[#050A14] transition-opacity duration-700 ${
+      className={`fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-black transition-opacity duration-700 ${
         phase === "exit" ? "opacity-0 pointer-events-none" : "opacity-100"
       }`}
     >

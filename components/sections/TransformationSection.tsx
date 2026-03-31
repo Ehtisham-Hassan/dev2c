@@ -6,7 +6,7 @@ export default function TransformationSection() {
   return (
     <section id="transformation" className="section-padding bg-[var(--bg-primary)] relative overflow-hidden">
       {/* Dark accent bg */}
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-blue-950/10 to-transparent pointer-events-none dark:via-blue-950/20" />
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-gray-900/5 to-transparent pointer-events-none dark:via-gray-900/10" />
       <div className="dot-grid absolute inset-0 opacity-20" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
