@@ -58,13 +58,12 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-10">
           {/* Brand Column */}
           <div className="sm:col-span-2 lg:col-span-2">
-            <Link href="/" className="flex items-center gap-2.5 group mb-4">
-              <div className="relative w-9 h-9 flex items-center justify-center">
-                <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-gray-800 to-gray-600 dark:from-gray-200 dark:to-gray-400 rotate-6" />
-                <span className="relative font-bold text-white text-sm">A</span>
+            <Link href="/" className="flex items-center gap-2.5 mb-4">
+              <div className="w-9 h-9 rounded-xl bg-[var(--text-primary)] flex items-center justify-center">
+                <span className="font-bold text-[var(--bg-primary)] text-sm font-[var(--font-jakarta)]">A</span>
               </div>
               <span className="text-lg font-bold font-[var(--font-jakarta)] text-[var(--text-primary)]">
-                AGI <span className="gradient-text">Solution</span>
+                AGI Solution
               </span>
             </Link>
             <p className="text-sm text-[var(--text-secondary)] leading-relaxed mb-5 max-w-xs">
@@ -110,18 +109,10 @@ export default function Footer() {
         {/* Contact Info Row */}
         <div className="mt-10 pt-8 border-t border-[var(--border)] flex flex-wrap items-center gap-6">
           <div className="flex items-center gap-2.5 text-sm text-[var(--text-secondary)]">
-            <Mail size={15} className="text-[var(--accent-cyan)] flex-shrink-0" />
-            <a href="mailto:hello@agisolution.ai" className="hover:text-[var(--accent-cyan)] transition-colors">
+            <Mail size={15} className="text-[var(--text-secondary)] flex-shrink-0" />
+            <a href="mailto:hello@agisolution.ai" className="hover:text-[var(--text-primary)] transition-colors">
               hello@agisolution.ai
             </a>
-          </div>
-          <div className="flex items-center gap-2.5 text-sm text-[var(--text-secondary)]">
-            <Phone size={15} className="text-[var(--accent-cyan)] flex-shrink-0" />
-            <span>+1 (555) 000-0000</span>
-          </div>
-          <div className="flex items-center gap-2.5 text-sm text-[var(--text-secondary)]">
-            <MapPin size={15} className="text-[var(--accent-cyan)] flex-shrink-0" />
-            <span>Office location coming soon</span>
           </div>
         </div>
       </div>

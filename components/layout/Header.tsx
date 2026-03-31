@@ -47,13 +47,18 @@ export default function Header() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 lg:h-20">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-2.5 group">
-              <div className="relative w-9 h-9 flex items-center justify-center">
-                <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-gray-800 to-gray-600 dark:from-gray-200 dark:to-gray-400 rotate-6 group-hover:rotate-12 transition-transform duration-300" />
-                <span className="relative font-bold text-white text-sm font-[var(--font-jakarta)]">A</span>
+            <Link href="/" className="flex items-center gap-2.5">
+              <div className={`w-9 h-9 rounded-xl flex items-center justify-center ${
+                scrolled ? "bg-[var(--text-primary)]" : "bg-white"
+              }`}>
+                <span className={`font-bold text-sm font-[var(--font-jakarta)] ${
+                  scrolled ? "text-[var(--bg-primary)]" : "text-black"
+                }`}>A</span>
               </div>
-              <span className="text-lg font-bold font-[var(--font-jakarta)] text-[var(--text-primary)]">
-                AGI <span className="gradient-text">Solution</span>
+              <span className={`text-lg font-bold font-[var(--font-jakarta)] ${
+                scrolled ? "text-[var(--text-primary)]" : "text-white"
+              }`}>
+                AGI Solution
               </span>
             </Link>
 
